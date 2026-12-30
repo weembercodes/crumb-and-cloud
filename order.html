@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickup order | Crumb &amp; Cloud (concept)</title>
+<meta name="description" content="Your pickup bag: choose a day and time slot and collect at the counter. Sample order; nothing is charged. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF7EC">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/grandstander.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-in">
+  <a class="logo" href="index.html" aria-label="Crumb & Cloud, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 64" width="230" height="64" role="img" aria-label="Crumb &amp; Cloud"><path d="M14 46 Q2 46 4 36 Q-2 26 10 24 Q12 12 26 14 Q34 4 46 10 Q60 8 60 22 Q72 24 68 36 Q70 46 58 46Z" fill="#F6B8C6" stroke="#4A2E2A" stroke-width="3" stroke-linejoin="round"/><path d="M22 34 Q30 22 38 30 Q46 22 52 34" fill="none" stroke="#4A2E2A" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="26" r="2.5" fill="#4A2E2A"/><circle cx="48" cy="25" r="2.5" fill="#4A2E2A"/><text x="78" y="34" font-family="Grandstander, Comic Sans MS, cursive" font-weight="800" font-size="27" fill="#4A2E2A" textLength="146" lengthAdjust="spacingAndGlyphs">Crumb &amp; Cloud</text><text x="79" y="54" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="11" letter-spacing="3" fill="#B03A5B" textLength="140" lengthAdjust="spacingAndGlyphs">BAKERY · SHILLONG</text></svg>
+</a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="menu.html">Menu</a><a href="cake.html">Build a cake</a><a href="classes.html">Classes</a><a href="story.html">Our story</a><a href="visit.html">Visit</a></nav>
+  <div class="head-r"><a class="bag-btn" href="order.html" aria-label="Your pickup bag"><span class="lbl" aria-hidden="true">Pickup bag</span><b class="bag-count" aria-hidden="true">0</b></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><p class="tag">Pickup</p><h1>Your pickup bag</h1><p class="lead">Choose when you will come by. We pack it fresh and keep it warm. Pay at the counter by UPI or cash.</p></div></section>
+<div class="wrap order"><div class="card"><h2 style="font-size:30px;margin-bottom:10px">In your bag</h2><ul class="bag-list" id="bag-list"></ul><div class="empty-bag" id="bag-empty" hidden><p>Your bag is empty.</p><a class="btn" href="menu.html">Browse the menu</a></div>
+  <div class="totals" id="bag-totals"><span>Items</span><span id="t-items">0</span><span class="t">Total</span><span class="t" id="t-total">₹0</span></div></div>
+<form class="card butter" id="pickup" novalidate><h2 style="font-size:30px;margin-bottom:14px">When will you come?</h2>
+  <label class="field"><span>Day</span><select name="day" id="p-day"></select><small id="p-day-note"></small></label>
+  <div class="field"><span id="p-slot-l">Time slot</span><div class="slots" id="p-slots" role="group" aria-labelledby="p-slot-l"></div><span class="err" id="p-slot-err"></span></div>
+  <label class="field"><span>Name</span><input name="name" autocomplete="name" aria-describedby="p-name-err"><span class="err" id="p-name-err"></span></label>
+  <label class="field"><span>Mobile</span><input name="phone" type="tel" autocomplete="tel" aria-describedby="p-phone-err"><span class="err" id="p-phone-err"></span></label>
+  <button class="btn" type="submit">Place pickup order</button><p style="font-size:14px;margin:12px 0 0;font-weight:700">Pay at the counter. This concept site charges nothing and sends nothing.</p></form>
+<div class="ticket" id="order-ok" hidden tabindex="-1"><p class="tag">Order placed</p><p class="num"></p><p class="ok-text"></p><a class="btn btn-l" href="menu.html">Back to the menu</a></div></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-top"><h2>Warm bread, <span>every morning</span>.</h2><a class="btn btn-p" href="order.html">Order for pickup</a></div>
+  <div class="foot-grid">
+    <div><p class="foot-h">The bakery</p><p>A small bakery and café in Laitumkhrah, Shillong. Baking since 2014, in the clouds since 2017.</p></div>
+    <div><p class="foot-h">Eat</p><ul><li><a href="menu.html">Today's menu</a></li><li><a href="cake.html">Custom cakes</a></li><li><a href="order.html">Pickup orders</a></li></ul></div>
+    <div><p class="foot-h">Learn</p><ul><li><a href="classes.html">Baking classes</a></li><li><a href="story.html">Our story</a></li><li><a href="visit.html">Hours &amp; FAQ</a></li></ul></div>
+    <div><p class="foot-h">Find us</p><ul><li>Near Laitumkhrah market</li><li>Shillong 793003, Meghalaya</li><li><a href="mailto:hello@crumbandcloud.com">hello@crumbandcloud.com</a></li><li>+91 87310 42659</li></ul></div>
+  </div>
+  <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=crumb-cloud">Ember Codes</a>. Crumb & Cloud is not a real business; menu, prices, people, reviews and contact details are samples. All drawings are original.</span><span>&copy; 2026 Ember Codes</span></div>
+</div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="menu-data">{"butter-croissant": {"name": "Butter croissant", "price": 95}, "khasi-orange-tart": {"name": "Khasi orange tart", "price": 140}, "cinnamon-roll": {"name": "Cinnamon cloud roll", "price": 110}, "choc-chip-cookie": {"name": "Brown butter cookie", "price": 70}, "blueberry-muffin": {"name": "Blueberry muffin", "price": 90}, "jam-donut": {"name": "Strawberry jam doughnut", "price": 85}, "country-sourdough": {"name": "Country sourdough", "price": 260}, "milk-loaf": {"name": "Hokkaido milk loaf", "price": 180}, "seeded-rye": {"name": "Seeded rye", "price": 240}, "gf-banana": {"name": "Banana walnut loaf", "price": 220}, "red-velvet-slice": {"name": "Red velvet slice", "price": 150}, "orange-tea-cake": {"name": "Khasi orange tea cake", "price": 130}, "lakadong-cake": {"name": "Lakadong turmeric cake", "price": 140}, "chicken-puff": {"name": "Chicken puff", "price": 90}, "veg-momo-puff": {"name": "Veg momo puff", "price": 80}, "cappuccino": {"name": "Cappuccino", "price": 140}, "ginger-lemon-tea": {"name": "Ginger lemon tea", "price": 80}, "orange-cooler": {"name": "Orange cloud cooler", "price": 120}}</script>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
